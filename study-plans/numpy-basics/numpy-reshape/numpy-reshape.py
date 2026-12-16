@@ -1,0 +1,16 @@
+import numpy as np
+
+def reshape_array(data: list, operation: str) -> np.ndarray:
+    """
+    Returns a float64 array with the shape selected by operation.
+    
+    """
+
+    arr = np.asarray(data, dtype = np.float64)
+    if operation == 'flatten':
+        return arr.flatten()
+    elif operation == 'transpose':
+        return np.transpose(arr)
+    else:
+        return np.expand_dims(arr, axis = 0)
+    pass
